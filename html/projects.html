@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Harsh Mali</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/shared.css">
+    <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body class="loading projects-page">
+    <!-- Animated Background -->
+    <div class="animated-background">
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">Harsh Mali</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item">
+                            <button id="theme-toggle" class="btn">
+                                <i class="fas fa-moon"></i>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Loading Screen -->
+    <div class="loader-wrapper">
+        <div class="loader">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="content-wrapper">
+            <section class="projects-section">
+                <div class="container">
+                    <h2 class="section-title" data-aos="fade-up">My Projects</h2>
+                    
+                    <!-- Project Categories -->
+                    <div class="project-categories" data-aos="fade-up">
+                        <button class="category-btn active" data-category="all">All</button>
+                        <button class="category-btn" data-category="data-analysis">Data Analysis</button>
+                        <button class="category-btn" data-category="web">Web Development</button>
+                        <button class="category-btn" data-category="python">Python</button>
+                    </div>
+
+                    <!-- Projects Grid -->
+                    <div class="projects-grid">
+                        <!-- Pandas Project -->
+                        <div class="project-card" data-category="data-analysis" data-aos="fade-up">
+                            <div class="project-image">
+                                <div class="project-thumbnail python-bg">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="../assets/project/Pandas Sales Data Case Study1.pdf" target="_blank" class="view-project">
+                                            <i class="fas fa-eye"></i> View Project
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <h3>Sales Data Analysis</h3>
+                                <p>Comprehensive analysis of sales data using Pandas, including data cleaning, visualization, and insights generation.</p>
+                                <div class="project-tech">
+                                    <span>Python</span>
+                                    <span>Pandas</span>
+                                    <span>Data Analysis</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Matplotlib Project -->
+                        <div class="project-card" data-category="data-analysis" data-aos="fade-up" data-aos-delay="100">
+                            <div class="project-image">
+                                <div class="project-thumbnail python-bg">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="../assets/project/matplotlib.pdf" target="_blank" class="view-project">
+                                            <i class="fas fa-eye"></i> View Project
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <h3>Data Visualization with Matplotlib</h3>
+                                <p>Advanced data visualization project showcasing various plotting techniques and custom visualizations.</p>
+                                <div class="project-tech">
+                                    <span>Python</span>
+                                    <span>Matplotlib</span>
+                                    <span>Visualization</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- NumPy Project -->
+                        <div class="project-card" data-category="python" data-aos="fade-up" data-aos-delay="200">
+                            <div class="project-image">
+                                <div class="project-thumbnail python-bg">
+                                    <i class="fas fa-calculator"></i>
+                                </div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="../assets/project/numpydemo.pdf" target="_blank" class="view-project">
+                                            <i class="fas fa-eye"></i> View Project
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <h3>NumPy Demonstrations</h3>
+                                <p>Exploration of NumPy capabilities including array operations, mathematical computations, and data manipulation.</p>
+                                <div class="project-tech">
+                                    <span>Python</span>
+                                    <span>NumPy</span>
+                                    <span>Scientific Computing</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Add more project cards here -->
+                    </div>
+
+                    <!-- Project Details Modal -->
+                    <div class="modal fade" id="projectModal" tabindex="-1">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title">Project Details</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <!-- Project details will be loaded here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Mouse Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/cursor.js"></script>
+    <script src="../js/projects.js"></script>
+</body>
+</html>

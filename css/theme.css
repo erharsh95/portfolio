@@ -1,0 +1,95 @@
+/* Light Theme (default) */
+:root {
+    --primary-color: #4a90e2;
+    --secondary-color: #6c63ff;
+    --accent-color: #4a90e2;
+    --accent-rgb: 74, 144, 226;
+    --text-color: #333;
+    --bg-color: #fff;
+    --card-bg: #fff;
+    --navbar-bg: rgba(255, 255, 255, 0.9);
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --svg-filter: invert(0.4) sepia(0.6) saturate(20) hue-rotate(180deg) brightness(0.8);
+}
+
+/* Dark Theme */
+.dark-mode {
+    --primary-color: #64b5f6;
+    --secondary-color: #7c4dff;
+    --accent-color: #64b5f6;
+    --accent-rgb: 100, 181, 246;
+    --text-color: #e0e0e0;
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --navbar-bg: rgba(18, 18, 18, 0.9);
+    --shadow-color: rgba(0, 0, 0, 0.3);
+    --svg-filter: invert(0.8) sepia(0.6) saturate(20) hue-rotate(190deg) brightness(1.2);
+}
+
+/* Theme Transitions */
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.dark-mode .navbar {
+    background-color: var(--navbar-bg);
+}
+
+.dark-mode .card,
+.dark-mode .about-content,
+.dark-mode .stat-item,
+.dark-mode .contact-info,
+.dark-mode .timeline-content {
+    background-color: var(--card-bg);
+    box-shadow: 0 10px 30px var(--shadow-color);
+}
+
+.dark-mode .nav-link {
+    color: var(--text-color);
+}
+
+.dark-mode .form-control {
+    background-color: var(--card-bg);
+    border-color: #333;
+    color: var(--text-color);
+}
+
+.dark-mode .form-control::placeholder {
+    color: #888;
+}
+
+/* Theme Toggle Button */
+#theme-toggle {
+    background: transparent;
+    border: none;
+    color: var(--text-color);
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#theme-toggle:hover {
+    transform: scale(1.1);
+}
+
+.dark-mode #theme-toggle .fa-moon {
+    display: none;
+}
+
+.dark-mode #theme-toggle .fa-sun {
+    display: inline-block;
+}
+
+#theme-toggle .fa-sun {
+    display: none;
+}
+
+.dark-mode #theme-toggle {
+    color: var(--primary-color);
+}
